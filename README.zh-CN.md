@@ -9,6 +9,8 @@
 [![Windows](https://img.shields.io/badge/platform-Windows-0078D6?style=for-the-badge&logo=windows)](#install)
 [![Linux](https://img.shields.io/badge/platform-Linux-333?style=for-the-badge&logo=linux)](#install)
 
+[![Coworker 的 GitHub 星标历史](https://api.star-history.com/chart?repos=leonjackman/coworker&type=date)](https://www.star-history.com/?repos=leonjackman%2Fcoworker&type=date)
+
 [English](README.md) · [简体中文](README.zh-CN.md)
 
 <p align="center">
